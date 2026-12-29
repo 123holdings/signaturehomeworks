@@ -3,7 +3,7 @@
   <div class="cert">
     <dt>{{ .name }}</dt>
     <dd><p>{{ .text }}</p>
-      <p class="cert__meta">{{ .holder }}<br>No. {{ .number }}<br>Current through {{ .through }}</p></dd>
+      <p class="cert__meta">{{ with .holder }}{{ . }}<br>{{ end }}No. {{ .number }}<br>Current through {{ .through }}</p></dd>
   </div>
   {{ end }}
 </dl>

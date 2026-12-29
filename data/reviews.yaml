@@ -1,5 +1,6 @@
 # Short, word-for-word excerpts from the Google reviews, newest wording as of 2026-12-29.
 # The full reviews are on Google (params.googleUrl). Update googleCount in hugo.toml when it changes.
+# The owner's name stays off the site, except his first name inside customer reviews.
 - {name: Eric Habert, text: "It looks better now then it did even before the damage!"}
 - {name: Cindy Williams, text: "Mike was able to float out the entire repair to a flawless finish"}
 - {name: Gabriel Wilson, text: "he followed through on absolutely everything he said he was going to do"}
