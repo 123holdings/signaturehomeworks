@@ -1,0 +1,6 @@
+{{- /* dict: img, alt, w, h, eager, sizes */ -}}
+{{- $r := resources.Get (printf "img/work/%s.jpg" .img) -}}
+{{- $w := .w -}}{{- $h := .h -}}
+{{- $big := $r.Fill (printf "%dx%d webp q80" $w $h) -}}
+{{- $small := $r.Fill (printf "%dx%d webp q78" (div $w 2) (div $h 2)) -}}
+<img src="{{ $big.RelPermalink }}" srcset="{{ $small.RelPermalink }} {{ div $w 2 }}w, {{ $big.RelPermalink }} {{ $w }}w" sizes="{{ .sizes | default "(min-width: 60rem) 35rem, 50vw" }}" width="{{ $w }}" height="{{ $h }}" alt="{{ .alt }}"{{ if .eager }} fetchpriority="high"{{ else }} loading="lazy"{{ end }} decoding="async">

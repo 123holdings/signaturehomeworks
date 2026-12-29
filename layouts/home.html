@@ -1,0 +1,40 @@
+{{ define "main" }}
+<section class="hero">
+  <div class="wrap hero__in">
+    <div class="hero__copy">
+      <h1>Repairs you can’t find once the paint dries</h1>
+      <p class="lead">Mike Beary repairs drywall, plaster and water-damaged ceilings, matches the texture and paints it to blend. Wildwood and the St. Louis area.</p>
+      <p class="actions"><a class="btn" href="{{ "contact/" | relURL }}">Request an estimate</a> {{ partial "tel.html" (dict "class" "btn btn--line" "text" (printf "Call %s" site.Params.phone)) }}</p>
+      <p class="rating"><a href="#reviews"><span class="stars" aria-hidden="true">★★★★★</span> {{ site.Params.googleRating }} from {{ site.Params.googleCount }} Google reviews</a></p>
+    </div>
+    <div class="hero__imgs">
+      <figure>{{ partial "pic.html" (dict "img" "plaster-ceiling-before" "alt" "Before: stained, patched plaster ceiling next to a stone chimney" "w" 960 "h" 1200 "eager" true "sizes" "(min-width: 60rem) 20rem, 50vw") }}<figcaption>Before</figcaption></figure>
+      <figure>{{ partial "pic.html" (dict "img" "plaster-ceiling-after" "alt" "After: the same ceiling with matched texture and no visible patch" "w" 960 "h" 1200 "eager" true "sizes" "(min-width: 60rem) 20rem, 50vw") }}<figcaption class="is-after">After</figcaption></figure>
+    </div>
+  </div>
+</section>
+
+<section class="band"><div class="wrap trades">
+  {{ range slice "general-contracting" "painting" }}{{ with site.GetPage . }}
+  <article class="trade">
+    {{ partial "pic.html" (dict "img" .Params.photo "alt" .Params.photoAlt "w" 1200 "h" 750) }}
+    <h2><a href="{{ .RelPermalink }}">{{ .Title }}</a></h2>
+    <p>{{ .Params.lead }}</p>
+    <ul>{{ range .Params.services }}<li>{{ .name }}</li>{{ end }}</ul>
+  </article>
+  {{ end }}{{ end }}
+</div></section>
+
+<section class="band band--tint"><div class="wrap">
+  <div class="sechead"><h2>Before and after</h2><p><a href="{{ "before-and-after/" | relURL }}">See all the jobs</a></p></div>
+  <div class="pairs pairs--home">{{ range where hugo.Data.work "img" "in" (slice "bedroom-ceiling" "kitchen-corner" "beam-ceiling" "fallen-ceiling") }}{{ partial "pair.html" . }}{{ end }}</div>
+</div></section>
+
+{{ partial "scroller.html" . }}
+
+<section class="band"><div class="wrap">
+  <h2>Certifications</h2>
+  {{ partial "certs.html" . }}
+</div></section>
+{{ partial "callout.html" . }}
+{{ end }}

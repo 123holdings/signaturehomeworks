@@ -1,0 +1,13 @@
+{{- $tall := eq .shape "tall" -}}
+{{- $w := 960 -}}{{- $h := cond $tall 1200 720 -}}
+<article class="pair{{ if $tall }} pair--tall{{ end }}">
+  <div class="pair__imgs">
+    <figure>{{ partial "pic.html" (dict "img" (printf "%s-before" .img) "alt" (printf "Before: %s" .title) "w" $w "h" $h) }}<figcaption>Before</figcaption></figure>
+    <figure>{{ partial "pic.html" (dict "img" (printf "%s-after" .img) "alt" (printf "After: %s" .title) "w" $w "h" $h) }}<figcaption class="is-after">After</figcaption></figure>
+  </div>
+  <h3>{{ .title }}</h3>
+  <p>{{ .text }}</p>
+  {{- with .review }}{{ with index (where hugo.Data.reviews "name" .) 0 }}
+  <blockquote><p>“{{ .text }}”</p><cite>{{ .name }}, Google review</cite></blockquote>
+  {{- end }}{{ end }}
+</article>

@@ -1,0 +1,10 @@
+<dl class="certs">
+  {{ range hugo.Data.certifications }}
+  <div class="cert">
+    <dt>{{ .name }}</dt>
+    <dd><p>{{ .text }}</p>
+      <p class="cert__meta">{{ .holder }}<br>No. {{ .number }}<br>Current through {{ .through }}</p></dd>
+  </div>
+  {{ end }}
+</dl>
+<p class="fine">EPA certification covers lead-based paint renovation, repair and painting only. Signature Homeworks LLC is certified only for purposes of TSCA Section 402. Certification is not an EPA endorsement.</p>

@@ -1,0 +1,11 @@
+<footer class="foot">
+  <div class="wrap foot__in">
+    <div>
+      <p class="foot__name">{{ site.Title }}</p>
+      <p>{{ site.Params.city }}, Missouri. Serving the St. Louis area.</p>
+    </div>
+    <p>{{ partial "tel.html" (dict "class" "") }}<br><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <p><a href="{{ "contact/" | relURL }}">Request an estimate</a><br><a href="{{ "pay/" | relURL }}">Pay your invoice</a><br><a href="{{ site.Params.reviewUrl }}">Leave a review</a></p>
+    <p class="foot__legal">© {{ now.Year }} {{ site.Params.legalName }}. EPA Lead-Safe Certified Firm {{ (index hugo.Data.certifications 0).number }}, certified only for purposes of TSCA Section 402. <a href="{{ "privacy/" | relURL }}">Privacy</a></p>
+  </div>
+</footer>

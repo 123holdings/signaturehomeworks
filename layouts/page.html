@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<section class="band"><div class="wrap prose">{{ .Content }}
+<p>{{ partial "tel.html" (dict "class" "btn" "text" (printf "Call %s" site.Params.phone)) }}</p></div></section>
+{{ end }}

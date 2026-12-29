@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<section class="band"><div class="wrap">
+  <dl class="services">{{ range .Params.services }}<div><dt>{{ .name }}</dt><dd>{{ .text }}</dd></div>{{ end }}</dl>
+</div></section>
+<section class="band band--tint"><div class="wrap">
+  <h2>{{ if eq .Params.trade "painting" }}Patched and painted{{ else }}Repaired and rebuilt{{ end }}</h2>
+  {{- $t := .Params.trade }}
+  <div class="pairs">{{ range hugo.Data.work }}{{ if in .trade $t }}{{ partial "pair.html" . }}{{ end }}{{ end }}</div>
+</div></section>
+{{ partial "callout.html" . }}
+{{ end }}

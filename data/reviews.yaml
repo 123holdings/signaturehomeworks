@@ -1,0 +1,39 @@
+# Short, word-for-word excerpts from the Google reviews, newest wording as of 2026-12-29.
+# The full reviews are on Google (params.googleUrl). Update googleCount in hugo.toml when it changes.
+- {name: Eric Habert, text: "It looks better now then it did even before the damage!"}
+- {name: Cindy Williams, text: "Mike was able to float out the entire repair to a flawless finish"}
+- {name: Gabriel Wilson, text: "he followed through on absolutely everything he said he was going to do"}
+- {name: Chip Dorsey, text: "Outstanding work with real attention to detail."}
+- {name: Joshua P, text: "a year after the repair, my ceiling still looks seamlessly great."}
+- {name: Frank Lennartz, text: "I’ve trusted Mike in my home when I’m away and would highly recommend him!"}
+- {name: David Bartman, text: "He replaced only what needed to be replaced. He kept way below my budget…"}
+- {name: Michael Yu, text: "he went to three different sherwin Williams locations and finally got the perfect match"}
+- {name: Tracy Anderson, text: "matching textured ceilings and colors flawlessly"}
+- {name: Cassie Schaub, text: "I have worked with this company on numerous occasions and I am never disappointed!"}
+- {name: Stephen White, text: "He was on time and did a phenomenal job."}
+- {name: Laura Kevrick, text: "He did everything that I asked for and was extremely particular in his work."}
+- {name: John Tate, text: "He's one of my go-to guys that I can rely on"}
+- {name: Glen Thomas, text: "He was able to match our existing ceiling paint perfectly."}
+- {name: Matt Meiners, text: "Highly recommend! Check out the before and after photos."}
+- {name: Tammy Borkowski, text: "He also did an exceptional job painting every inch of that room."}
+- {name: Sharon Gonterman, text: "Mike went above and beyond to fix our ceiling issue."}
+- {name: Tim Obermoeller, text: "He matched the new paint with the old and blended it perfectly."}
+- {name: Joel kevrick, text: "He pays great attention to detail which I find very difficult in today’s market."}
+- {name: Diana Leman, text: "he was amazing at matching the color"}
+- {name: Linda Louise Smegner, text: "The ceiling fell through. Signature Homeworks, did an awesome job."}
+- {name: Maribeth Hollon, text: "Mike was very accommodating, did precision work and was very friendly."}
+- {name: Michael Jennings, text: "Mike did an excellent Job painting our large bathroom."}
+- {name: Jyothi Swamy, text: "he was patient, thorough and prompt."}
+- {name: Dennis Manning, text: "Mike did an amazing job fixing our ceiling"}
+- {name: B B, text: "Mike is always on time, plans well, and reliable!"}
+- {name: Tyke Matlack, text: "Quality painting from Mike with a lovely sense of humor and honesty."}
+- {name: christina, text: "I was so impressed with the level of professionalism and efficiency!"}
+- {name: Joe Corbett, text: "Really appreciate the responsiveness in courtesy received when in my home."}
+- {name: Brooke W, text: "Mike did a nice job on a tricky high ceiling."}
+- {name: Bill S, text: "Great workmanship, attention to detail and follow up."}
+- {name: huang chen, text: "Mike was doing a great job with troubleshooting"}
+- {name: L, text: "Great work and nice guy!"}
+- {name: grace jansen, text: "Very professional and tidy"}
+- {name: Austin Craddock, text: "Very reliable and thorough"}
+- {name: Julie Wiegers, text: "good communication"}
+# Five stars with no written comment: Brook Mullen, Don Milum, Ben Kluwe.

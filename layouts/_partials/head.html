@@ -1,0 +1,27 @@
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+{{- $title := printf "%s | %s" .Title site.Title -}}
+{{- with .Params.seoTitle }}{{ $title = . }}{{ end -}}
+{{- $desc := .Description | default site.Params.description }}
+<title>{{ $title }}</title>
+<meta name="description" content="{{ $desc }}">
+<link rel="canonical" href="{{ .Permalink }}">
+{{ if .Params.noindex }}<meta name="robots" content="noindex">{{ end }}
+<meta property="og:type" content="website">
+<meta property="og:site_name" content="{{ site.Title }}">
+<meta property="og:title" content="{{ $title }}">
+<meta property="og:description" content="{{ $desc }}">
+<meta property="og:url" content="{{ .Permalink }}">
+<meta property="og:image" content="{{ "img/og.png" | absURL }}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="{{ "favicon.svg" | relURL }}" type="image/svg+xml">
+<link rel="preload" href="{{ "fonts/libre-franklin-latin-wght-normal.woff2" | relURL }}" as="font" type="font/woff2" crossorigin>
+{{ $css := resources.Get "css/main.css" | minify | fingerprint }}
+<link rel="stylesheet" href="{{ $css.RelPermalink }}" integrity="{{ $css.Data.Integrity }}">
+{{ $js := resources.Get "js/main.js" | minify | fingerprint }}
+<script src="{{ $js.RelPermalink }}" integrity="{{ $js.Data.Integrity }}" defer></script>
+{{ if .IsHome }}
+{{- $p := site.Params -}}
+{{- $org := dict "@context" "https://schema.org" "@type" "HomeAndConstructionBusiness" "name" site.Title "url" site.BaseURL "logo" ("img/logo-full.svg" | absURL) "image" ("img/og.png" | absURL) "description" $p.description "telephone" (printf "+1%s" (replaceRE "[^0-9]" "" $p.phone)) "email" $p.email "areaServed" "St. Louis, Missouri" "address" (dict "@type" "PostalAddress" "addressLocality" $p.city "addressRegion" $p.region "addressCountry" "US") "sameAs" (slice $p.googleUrl) }}
+<script type="application/ld+json">{{ $org | jsonify | safeJS }}</script>
+{{ end }}

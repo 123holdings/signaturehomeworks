@@ -1,0 +1,11 @@
+<form class="form" name="estimate" method="POST" action="{{ "thanks/" | relURL }}" data-netlify="true" netlify-honeypot="website">
+  <input type="hidden" name="form-name" value="estimate">
+  <p class="form__trap"><label>Leave this field empty <input name="website" tabindex="-1" autocomplete="off"></label></p>
+  <div class="form__row"><label for="f-name">Name</label><input id="f-name" name="name" autocomplete="name" required></div>
+  <div class="form__row"><label for="f-phone">Phone</label><input id="f-phone" name="phone" type="tel" autocomplete="tel" required></div>
+  <div class="form__row"><label for="f-email">Email</label><input id="f-email" name="email" type="email" autocomplete="email" required></div>
+  <div class="form__row"><label for="f-type">Type of work</label><select id="f-type" name="work"><option>Drywall or ceiling repair</option><option>Painting</option><option>Water damage repair</option><option>Trim or wood walls</option><option>Something else</option></select></div>
+  <div class="form__row form__row--wide"><label for="f-addr">Job address <span>optional</span></label><input id="f-addr" name="address" autocomplete="street-address"></div>
+  <div class="form__row form__row--wide"><label for="f-msg">What needs fixing?</label><textarea id="f-msg" name="message" rows="5" required></textarea></div>
+  <p class="form__row--wide"><button class="btn" type="submit">Send request</button></p>
+</form>

@@ -1,0 +1,12 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<section class="band"><div class="wrap contact">
+  {{ partial "form.html" . }}
+  <div class="contact__side">
+    <h2>Call or email</h2>
+    <p>{{ partial "tel.html" (dict "class" "big") }}</p>
+    <p><a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a></p>
+    <p>Photos help. Reply to Mike’s email with a few and he can tell you more before the visit.</p>
+  </div>
+</div></section>
+{{ end }}

@@ -1,0 +1,2 @@
+<a class="{{ .class }}" href="tel:+1{{ replaceRE "[^0-9]" "" site.Params.phone }}">{{ .text | default site.Params.phone }}</a>
+{{- /* no newline */ -}}

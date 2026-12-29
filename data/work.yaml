@@ -1,0 +1,49 @@
+# Before and after pairs. Files are assets/img/work/<img>-before.jpg and -after.jpg.
+# "review" is optional. When set, it must match a name in data/reviews.yaml. trade: contracting or painting (or both).
+- img: plaster-ceiling
+  title: Water-stained plaster, textured to match
+  text: A 75 year old plaster ceiling, patched and retextured beside the chimney.
+  review: Matt Meiners
+  trade: [contracting, painting]
+  shape: tall
+- img: fireplace-wall
+  title: Wall and ceiling above a fireplace
+  text: Patched from the mantel up onto the ceiling, then painted to match.
+  trade: [contracting, painting]
+  shape: tall
+- img: bedroom-ceiling
+  title: Ceiling opened up by a leak
+  text: New drywall, finished and painted.
+  review: Eric Habert
+  trade: [contracting, painting]
+- img: kitchen-corner
+  title: Leak in a kitchen corner
+  text: Hole closed, wall smoothed and the ceiling texture blended.
+  trade: [contracting, painting]
+- img: wood-wall
+  title: Water-damaged wood wall
+  text: Old boards out, new wood wall in under the skylight.
+  review: Michael Jennings
+  trade: [contracting]
+- img: beam-ceiling
+  title: Vaulted ceiling with repeat leaks
+  text: Opened, reinsulated, closed and painted.
+  review: Dennis Manning
+  trade: [contracting, painting]
+- img: pipe-enclosure
+  title: Outdoor pipe enclosure
+  text: Rebuilt, insulated inside and painted.
+  review: Joel kevrick
+  trade: [contracting]
+  shape: tall
+- img: wall-hole
+  title: Hole in a painted wall
+  text: Patched, floated out and painted wall to wall.
+  review: Chip Dorsey
+  trade: [painting]
+  shape: tall
+- img: fallen-ceiling
+  title: Ceiling that came down
+  text: Fallen drywall replaced and the texture blended.
+  review: Linda Louise Smegner
+  trade: [contracting, painting]

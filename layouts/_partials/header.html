@@ -1,0 +1,13 @@
+<header class="top">
+  <div class="wrap top__in">
+    <a class="top__logo" href="{{ "/" | relURL }}"><img src="{{ "img/logo-wide.svg" | relURL }}" width="700" height="138" alt="Signature HomeWorks home"></a>
+    <button class="top__toggle" type="button" aria-expanded="false" aria-controls="nav">Menu</button>
+    <nav class="nav" id="nav" aria-label="Main">
+      {{ $page := . }}
+      {{ range site.Menus.main }}<a href="{{ .URL }}"{{ if $page.IsMenuCurrent "main" . }} aria-current="page"{{ end }}>{{ .Name }}</a>
+      {{ end }}
+      <a class="nav__pay" href="{{ "pay/" | relURL }}">Pay invoice</a>
+    </nav>
+    {{ partial "tel.html" (dict "class" "top__tel") }}
+  </div>
+</header>

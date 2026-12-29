@@ -1,0 +1,5 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<section class="band"><div class="wrap"><div class="pairs">{{ range hugo.Data.work }}{{ partial "pair.html" . }}{{ end }}</div></div></section>
+{{ partial "callout.html" . }}
+{{ end }}

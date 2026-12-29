@@ -1,0 +1,22 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+<section class="band"><div class="wrap pay">
+  <div class="pay__main">
+    {{ with site.Params.squareLink }}
+    <h2>Pay online</h2>
+    <p>You pay on Square’s secure page. Enter the amount from your invoice, and add your invoice number or job address so the payment is matched to your job.</p>
+    <p><a class="btn btn--big" href="{{ . }}" rel="noopener">Pay with Square</a></p>
+    {{ else }}
+    <h2>Pay by card</h2>
+    <p>Call or email and Mike will send you a secure Square invoice you can pay online.</p>
+    <p class="actions">{{ partial "tel.html" (dict "class" "btn" "text" (printf "Call %s" site.Params.phone)) }} <a class="btn btn--line" href="mailto:{{ site.Params.email }}?subject=Pay%20my%20invoice">Email Mike</a></p>
+    {{ end }}
+  </div>
+  <div>
+    <h2>Pay by check</h2>
+    <p>Make it out to {{ site.Params.legalName }} and write the invoice number on the memo line. Mail it to the address on your invoice, or hand it to Mike.</p>
+    <h2>Question about your invoice?</h2>
+    <p>Call {{ partial "tel.html" (dict "class" "") }} or email <a href="mailto:{{ site.Params.email }}">{{ site.Params.email }}</a>.</p>
+  </div>
+</div></section>
+{{ end }}

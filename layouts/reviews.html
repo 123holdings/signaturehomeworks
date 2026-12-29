@@ -1,0 +1,8 @@
+{{ define "main" }}
+{{ partial "pagehead.html" . }}
+{{ partial "scroller.html" . }}
+<section class="band"><div class="wrap">
+  <div class="quotes">{{ range hugo.Data.reviews }}{{ partial "quote.html" . }}{{ end }}</div>
+  <p class="actions"><a class="btn" href="{{ site.Params.googleUrl }}">Read the full reviews on Google</a> <a class="btn btn--line" href="{{ site.Params.reviewUrl }}">Leave a review</a></p>
+</div></section>
+{{ end }}

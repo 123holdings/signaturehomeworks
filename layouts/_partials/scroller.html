@@ -1,0 +1,15 @@
+{{- $n := len hugo.Data.reviews -}}{{- $half := div $n 2 -}}
+<section class="reviews" id="reviews" aria-labelledby="rv-h">
+  <div class="wrap reviews__head">
+    <h2 id="rv-h">{{ site.Params.googleRating }} stars across {{ site.Params.googleCount }} Google reviews</h2>
+    <p class="reviews__links"><button class="textbtn" type="button" data-pause>Pause scrolling</button> <a href="{{ site.Params.googleUrl }}">Read them on Google</a></p>
+  </div>
+  {{ range $i, $row := slice (first $half hugo.Data.reviews) (after $half hugo.Data.reviews) }}
+  <div class="marquee{{ if $i }} marquee--back{{ end }}" tabindex="0" role="group" aria-label="Customer reviews, row {{ add $i 1 }}">
+    <div class="marquee__track">
+      <div class="marquee__set">{{ range $row }}{{ partial "quote.html" . }}{{ end }}</div>
+      <div class="marquee__set" aria-hidden="true">{{ range $row }}{{ partial "quote.html" . }}{{ end }}</div>
+    </div>
+  </div>
+  {{ end }}
+</section>
